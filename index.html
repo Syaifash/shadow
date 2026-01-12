@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <script>
+    fetch("https://raw.githubusercontent.com/Syaifash/shadow/main/link.txt")
+      .then(r => r.text())
+      .then(u => location.replace(u.trim()));
+  </script>
+</head>
+</html>
